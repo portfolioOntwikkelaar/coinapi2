@@ -1,18 +1,20 @@
-import React from 'react'
-import { FaCoins } from "react-icons/fa";
-import { Link } from "react-router-dom";
-import './Navbar.css'
+import React from 'react';
+import { FaBitcoin } from 'react-icons/fa';
+import './Navbar.css';
 
 const Navbar = () => {
   return (
-    <Link to='/'>
-      <div className='navbar'>
-        <FaCoins className='icon' />
-        <h1> Coin <span className='purple'>Search</span></h1>
+    <nav className="navbar">
+      <div className="logo"><span className="accent">Crypto</span>Glass</div>
+      <div className="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Markets</a>
+        <a href="#">Trends</a>
+        <a href="#">Portfolio</a>
       </div>
-      
-    </Link>
-  )
-}
+      <FaBitcoin className="icon" />
+    </nav>
+  );
+};
 
-export default Navbar
+export default Navbar;
