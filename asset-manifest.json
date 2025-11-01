@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/coinapi2/static/css/main.a7d453e9.css",
+    "main.js": "/coinapi2/static/js/main.37c9aad5.js",
+    "index.html": "/coinapi2/index.html",
+    "main.a7d453e9.css.map": "/coinapi2/static/css/main.a7d453e9.css.map",
+    "main.37c9aad5.js.map": "/coinapi2/static/js/main.37c9aad5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7d453e9.css",
+    "static/js/main.37c9aad5.js"
+  ]
+}
